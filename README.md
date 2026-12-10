@@ -1,9 +1,9 @@
 # Gurumin Modding and Script Fixes
 TLDR:
 - Install a fresh copy of Gurumin
-- Install the Enhanced Rendering Mod
-- Install the PSP Outfits (JP or EN)
-- Install the Script Fixes
+- Install the [Enhanced Rendering Mod](https://github.com/ObeseCatLord/Gurumin-Enhanced-Rendering/releases)
+- Install the PSP Outfits ([JP](https://www.mediafire.com/file/cfdv3526znwlg8t/Gurumin_PSP_Outfits_JP.zip/file) or [EN](https://www.mediafire.com/file/njpt5i7l36fwwnp/Gurumin_PSP_Outfits_ENG.zip/file))
+- Install the [Script Fixes](https://github.com/Tenome/Gurumin-Modding/releases)
 - Play the game
 
 Repository for the original dialog/UI text of Gurumin: A Monstrous Adventure, as well as corrections for the PC version and some notes on my attempt at modding Gurumin. All files have been converted to txt via itmcnv.exe (or just renaming the file extension, in the case of the PSP scr .bin files).
