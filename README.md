@@ -69,6 +69,17 @@ The English PC release contains 75 .itm files in *3dData* which encompass both t
 
 ## Changelog
 
+### 12.12.2026
+* The release zips now carry every fixed cutscene file (`3ddata`), not only `map.itm`. Before, the PSP Outfits zip had none of the 17 fixed cutscene files and the Mosby zip had 4.
+* Mosby: `isk_3_3.itm` was missing (its four translated lines never showed). "I guess not." (そうかもね) is now "Maybe so.", and "What are doing here?" is now "What are you doing here?".
+* Choco Cake: the cake is always given back. The old check used `ch[400]`, which is the character Parin is talking to and is reset to -1 after every talk, so the cake could still be eaten and lost.
+* Disk's "Just put all of them up for me" box had one argument too many, and the Boss Rush interview menu had a missing `;`.
+* Wallpaper: "Really Boring Class" is #8, not a second #5.
+* Restored cut-off lines: Pierre's "That was the largest earthquake I've ever felt.", "If you wish to pass, bring someone to entertain me.", "Another dimensional hole must have opened somewhere.", and Fan's "For once, he went off to work early".
+* Commas: a full-width comma is always followed by a space (it was drawn as "you,Parin"), and ASCII commas in dialogue are now full-width.
+* Lines too wide for the dialogue box were re-wrapped. Boss Rush interview questions wider than the choice box were shortened.
+* Typos: Trespassing, mischievous, forgotten, ordered, monstrous, unconscious, Seize, privileged, fearsomely, it's been, its owner, Humans, shop's, have flown, have seen, Whoever, instincts get, a doubled "now", "ending...", "anything...", "are you?", "It will", ￥1，000, "you enjoy", "Satou".
+
 ### Fixes
 * Misc. typos, fixed speech bubble code, and general proofreading before I made this repository, need to go back and do a comparison for a detailed changelog
 * Renamed "A Boring Class" to "Really Boring Class" so the secret makes sense (big oversight by Mastiff imo).

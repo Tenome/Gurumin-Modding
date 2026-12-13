@@ -74,7 +74,7 @@
 // JP: そうかもね
 // Original EN: I guess so.
 // ##0696,ZIM,Mosby: O hirdd dp.,0.58,-1,400,150
-##0696,ZIM,Mosby: 〔I guess not.〕,0.58,-1,400,150
+##0696,ZIM,Mosby: 〔Maybe so.〕,0.58,-1,400,150
 ##0696,CS2,50,2,B08_008_
 ##0696,---,7, (o) 
 ##0696,FL2,0,0.58
@@ -106,13 +106,13 @@
 ##1294,---,7,字幕
 // ##1294,ZIM,Rocko: I am growing my father's hair?,90,-1,400,150
 // Original JP is "I have a pen" in English, like he's trying to talk to a tourist
-##1294,ZIM,Rocko: Uh， uh... 「Ｉ　ｈａｖｅ　ａ　ｐｅｎ」?,90,-1,400,150
+##1294,ZIM,Rocko: Uh， uh... 「Ｉ　ｈａｖｅ　ａ　ｐｅｎ？」,90,-1,400,150
 ##1294,CS2,50,1,B08_013_
 ##1294,---,7, (o) 
 ##1294,FL2,1,2.07
 ##1412,---,7,字幕
 // ##1412,ZIM,Rocko: My boot is full of eels?,90,-1,400,150
-##1412,ZIM,Rocko: 『Xie xie 』?,90,-1,400,150
+##1412,ZIM,Rocko: 『Xie xie』?,90,-1,400,150
 ##1412,CS2,50,1,B08_014_
 ##1412,---,7, (o) 
 ##1412,FL2,1,0.64

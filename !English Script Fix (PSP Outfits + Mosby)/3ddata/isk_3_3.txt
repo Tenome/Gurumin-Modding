@@ -80,7 +80,7 @@
 // Official: I'm here, look my way!
 // TL Check: HEY HEY I'M HERE NOW
 // ##1116,ZIM,???: O'^ jrtr^ ;ppl ^u esu!,1.75,-1,400,150
-##1116,ZIM,???: Hey， hey， I'm here now!,1.75,-1,400,150
+##1116,ZIM,???: 〔Hey， hey， I'm here now!〕,1.75,-1,400,150
 ##1116,CS2,50,3,B04_011_
 ##1210,---,7,字幕
 ##1210,ZIM,Prince: Hello Mosby.,1.46,-1,400,150

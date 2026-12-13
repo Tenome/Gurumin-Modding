@@ -1,5 +1,5 @@
 #VERSION 2201
-// Gurumin Script Fix v.10-20-2026
+// Gurumin Script Fix v.12-12-2026
 // https://github.com/Tenome/Gurumin-Modding
 // This update incorporates the PSP (ENG) modification that Claude got working, from https://github.com/ObeseCatLord/gurumin-enhanced-rendering
 // Dev comments are being Google TL'd. Since there are a lot and I'm just copy-pasting to get through them, some names might be wrong.
@@ -15951,7 +15951,7 @@ SET 0093 0002 0260 0269 -001 0000 後ダメージ
 0054 Plat　Medal 0000 1 1 0 2 1 -------- ---------- 0000027   1087 010000 00004 0000 0000 0000 A　99％　pure　platinum　medal.　Very　rare.
 0055 Black　Urn 0000 1 0 1 2 1 mt_put.it3 ---------- 0000061   1201 010000 00004 0000 0000 0000 A　jar　filled　with　black　terror.
 
-0056 Monkey　Hat 0000 1 1 0 2 1 mt_sou.it3 eq_013.it3 0000050    100 010000 00004 0000 0000 0000 Monkey　instincts　gets　you　more　money!
+0056 Monkey　Hat 0000 1 1 0 2 1 mt_sou.it3 eq_013.it3 0000050    100 010000 00004 0000 0000 0000 Monkey　instincts　get　you　more　money!
 0057 Nightcap 0000 1 1 0 2 1 mt_sou.it3 eq_011.it3 0000050    101 010000 00004 0000 0000 0000 Stops　snoring?
 
 0058 Low　Table   0000 1 1 0 2 1 ---------- ---------- 0000027    1436 010000 00004 0000 0000 0000 A　Japanese-style　dining　table.  
@@ -16112,7 +16112,7 @@ SET 0093 0002 0260 0269 -001 0000 後ダメージ
 0054 Plat　Medal	0004 74 1 0 2 1 0045 0000 0000 000 000 000 000 050 050 050 032 0251 0000050 00003 0012 0077 A　99％　pure　platinum　medal.　Very　rare.
 0055 Black　Urn		0000 13 0 0 2 1 0023 0000 0000 000 001 000 000 050 050 050 032 0077 0000050 00003 -040 0070 A　jar　filled　with　black　terror.
 
-0056 Monkey　Hat	0001 32 1 0 2 1 0008 0000 0000 000 000 000 000 000 000 000 032 0226 0000050 00003 0027 0070 Monkey　instincts　gets　you　more　money!
+0056 Monkey　Hat	0001 32 1 0 2 1 0008 0000 0000 000 000 000 000 000 000 000 032 0226 0000050 00003 0027 0070 Monkey　instincts　get　you　more　money!
 0057 Nightcap 0001 33 1 0 2 1 0010 0000 0000 000 000 000 000 000 000 000 032 0224 0000050 00003 0038 0081 Stops　snoring?
 
 0058 Low　Table		0003 65 1 0 2 1 0051 0000 0000 000 000 000 000 045 040 025 032 0138 0000300 00003 -028 0060 A　Japanese-style　dining　table.  
@@ -17037,7 +17037,7 @@ int main()
 			//Fan
 			Message(3,"I　had　some　cakes","disappear　again!","","");
 			Message(3,"I　felt　something　in　the　room，","but　didn't　see　anyone!","","");
-			Message(3,"Since　then，　its　been","quiet，　but...","","");
+			Message(3,"Since　then，　it's　been","quiet，　but...","","");
 		}
 		Message(3,"So，　can　I　get　you","anything　today?","","");
 
@@ -17082,7 +17082,7 @@ int main()
 			{
 				if (ch[2003] == 4)
 				{
-					Message(3,"Cylinder?　For　once　","He　went　off　for　work","early　this　morning.","");
+					Message(3,"Cylinder?","For　once，　he　went　off　to　work","early　this　morning.","");
 					Message(3,"It's　nice　and　peaceful　","here　when　he's　out.","","");
 					Message(3,"It's　a　shame","it　won't　last.","","");
 				}
@@ -17334,7 +17334,7 @@ int main()
 
 				//Fan
 				Message(3,"Really?　Hmm...","","","");
-				Message(3,"Would you like something?","Prices are a bit high, though.","","");
+				Message(3,"Would you like something?","Prices are a bit high，　though.","","");
 			}
 			else
 			{
@@ -17435,7 +17435,7 @@ int main()
 			//Fan
 			Message(3,"Cylinder　loves　to　come　here","and　talk　my　ear　off!","","");
 			Message(3,"But　he's　a　regular.","I　can't　complain.","","");
-			Message(3,"Anyway，　can　I　","help　you，Parin?","","");
+			Message(3,"Anyway，　can　I　","help　you，　Parin?","","");
 		}
 		else
 		{
@@ -17499,7 +17499,7 @@ int main()
 			Message(0,"Hey!　That's　not　fair!","","","");
 			Message(0,"Who's　behind　all　this?!","","","");
 			//Fan
-			Message(3,"I have no idea.","Anyway, can I help you?","","");
+			Message(3,"I have no idea.","Anyway，　can I help you?","","");
 		}
 		else
 		{
@@ -19243,7 +19243,7 @@ int main()
 		SelText("All　On",10);
 		SelText("Standing　Combo　F",1);
 		SelText("Walking　Combo　F",2);
-		SelText("Sieze　Combo　F",3);
+		SelText("Seize　Combo　F",3);
 		SelText("JL　Combo　F",4);
 		SelText("Revolving　Moon",5);
 		SelText("Earth　Revolver",6);
@@ -20272,7 +20272,7 @@ int main()
 		ch[400] = 16;
 		//Poco
 		Message(16,"S-So　uncool.","","","");
-		Message(16,"Great，　it　won't　come","off.　My　monsterous　","reputation　is　done　for.","");
+		Message(16,"Great，　it　won't　come","off.　My　monstrous　","reputation　is　done　for.","");
 		ch[400] = -1;
 		return 0;
 	}
@@ -21783,7 +21783,7 @@ int main()
 			KaguTest(99993,0);
 
 			ch[50] = -1;
-			SelStart(50)
+			SelStart(50);
 			SelText("Beginner",1);
 			SelText("Normal",2);
 			SelText("Hard",3);
@@ -22182,7 +22182,7 @@ int main()
 		{
 			//Puku
 			Message(17,"A　while　ago，　Motoro　went　to　","visit　a　human　in　town，　but...","","");
-			Message(17,"...he　found　Pino　and　I，","unconcious，　and　helped　us.","","");
+			Message(17,"...he　found　Pino　and　I，","unconscious，　and　helped　us.","","");
 			//Parin
 			Message(0,"Who　was　he　going　to　see?","","","");
 			//Puku
@@ -22200,7 +22200,7 @@ int main()
 		{
 			//Puku
 			Message(17,"A　while　ago，　Motoro　went　to　","visit　a　human　in　town，　but...","","");
-			Message(17,"...he　found　Pino　and　I，","unconcious，　and　helped　us.","","");
+			Message(17,"...he　found　Pino　and　I，","unconscious，　and　helped　us.","","");
 		}
 		ch[400] = -1;
 		return 0;
@@ -22413,13 +22413,13 @@ int main()
 			//Puku
 			Message(17,"Pierre　is　safe，　thanks","to　you，　Parin.","","");
 			Message(17,"When　they　attacked　our","village，　the　Phantoms","stole　all　our　furniture.","");
-			Message(17,"If　you　find　any　furniture，","give　it　back　to　it's　owner.","","");
+			Message(17,"If　you　find　any　furniture，","give　it　back　to　its　owner.","","");
 		}
 		else
 		{
 			//Puku
 			Message(17,"When　they　attacked　our","village，　the　Phantoms","stole　all　our　furniture.","");
-			Message(17,"If　you　find　any　furniture，","give　it　back　to　it's　owner.","","");
+			Message(17,"If　you　find　any　furniture，","give　it　back　to　its　owner.","","");
 		}
 	}
 	if (ch[3200] && !ch[507])
@@ -22547,13 +22547,13 @@ int main()
 				Message(19,"Me?","","","");
                 // JP line is 我輩はホッカーに燃えているメダルマニアの間では有名なネコおばけである
 				//Message(19,"I　am　a　cat　monster.　I　like","to　collect　rare　medals.","I　also　love　hoccer.","");
-                Message(19,"I am a well-known cat monster amongst","medal enthusiasts. My collection is second to none.","I also love hoccer.","");
+                Message(19,"I am a well-known cat monster","amongst medal enthusiasts.","My collection is second to none.","I also love hoccer.");
 
 				//Parin
 				Message(0,"Hoccer?","","","");
 
 				//Motoro
-				Message(19,"Human's　don't　know　about　it，","but　in　the　monster　world，","hoccer　is　an　incredibly　popular　sport.","");
+				Message(19,"Humans　don't　know　about　it，","but　in　the　monster　world，","hoccer　is　an　incredibly　popular　sport.","");
 				Message(19,"Night　and　day，　I　train　with","the　mole　brothers.","I　will　take　the　world　title!","");
 
 				//Parin
@@ -22586,13 +22586,13 @@ int main()
 				Message(19,"Me?","","","");
                 // JP line is 我輩はホッカーに燃えているメダルマニアの間では有名なネコおばけである
 				//Message(19,"I　am　a　cat　monster.　I　like","to　collect　rare　medals.","I　also　love　hoccer.","");
-                Message(19,"I am a well-known cat monster amongst","medal enthusiasts. My collection is second to none.","I also love hoccer.","");
+                Message(19,"I am a well-known cat monster","amongst medal enthusiasts.","My collection is second to none.","I also love hoccer.");
 
 				//Parin
 				Message(0,"Hoccer?","","","");
 
 				//Motoro
-				Message(19,"Human's　don't　know　about　it，","but　in　the　monster　world，","hoccer　is　an　incredibly　popular　sport.","");
+				Message(19,"Humans　don't　know　about　it，","but　in　the　monster　world，","hoccer　is　an　incredibly　popular　sport.","");
 				Message(19,"Night　and　day，　I　train　with","the　mole　brothers.","I　will　take　the　world　title!","");
 
 				//Parin
@@ -22754,7 +22754,7 @@ int main()
 					break;
 				case 4: // ５００ぺんね
 					Message(19,"You've　brought　me","yet　another　medal?","","");
-					Message(19,"However，　now　the　market","is　much　lower　now.","","");
+					Message(19,"However，　the　market","is　much　lower　now.","","");
 					Message(19,"All　I　can　offer","is　￥500，　I'm　afraid.","","");
 					ch[420] = 1;
 					KaguTest(20006,54);
@@ -22762,7 +22762,7 @@ int main()
 					break;
 				case 5: // １００ぺんね
 					Message(19,"Wow，　you　certainly　keep","these　medals　coming.","","");
-					Message(19,"However，　now　the　market","has　hit　rock　bottom.","","");
+					Message(19,"However，　the　market","has　hit　rock　bottom.","","");
 					Message(19,"All　I　can　offer","is　￥100，　I'm　afraid.","","");
 					ch[420] = 1;
 					KaguTest(20006,54);
@@ -27965,12 +27965,12 @@ int main()
 		{
 			// 合格して無いとき
 			Message(58,"The　rules　are　simple，　Miss.","","","");
-			Message(58,"Who　ever　destroys　the","most　rocks　is　the　winner!","","");
+			Message(58,"Whoever　destroys　the","most　rocks　is　the　winner!","","");
 			Message(58,"Beat　me，　and　I'll　help","you　with　that　big　rock.","","");
 		}
 		else
 		{
-			Message(58,"Who　ever　destroys　the","most　rocks　is　the　winner!","","");
+			Message(58,"Whoever　destroys　the","most　rocks　is　the　winner!","","");
 		}
 		Message(58,"Ready?　Let's　go!","","","");
 		Wait(15);
@@ -28215,7 +28215,7 @@ int main()
 			// トゥルー
 			//Digby (Moguro)
 			Message(1,"Hahaa!　You　defeated","Tokaron!　Congrats!","","");
-			Message(1,"That　Motoro　rarely","tells　us　anything..","","");
+			Message(1,"That　Motoro　rarely","tells　us　anything...","","");
 			Message(1,"I　would　have","helped　had　I　known!","","");
 		}
 	}
@@ -28454,14 +28454,14 @@ int main()
 			if (!ch[2012] || !ch[2013] || !ch[2014])
 			{
                 //Original JP is 一枚残らず、街の中に貼ってきちゃってよ
-				Message(5,"Just　put　all","of　them　up　for　me.","Thanks　again!","","");
+				Message(5,"Just　put　all","of　them　up　for　me.","Thanks　again!","");
 			}
 			else
 			{
 				//Disk
 				Message(5,"Oh， hello Parin. Thanks for putting up","those ads for me.","","");
                 // Original JP is ありがとう、これはお礼だよ
-				Message(5,"This is for you, just a token of my appreciation.","","","");
+				Message(5,"This　is　for　you，　just　a　token","of　my　appreciation.","","");
 
 				//システム
 				SE(853);
@@ -28484,7 +28484,7 @@ int main()
 				//Disk
 				Message(5,"A-actually...","","","");
 				Message(5,"A　mistake　in　my　ad","listed　a　20，000　Pockle","item　as　a　20　Pockle　item.","");
-				Message(5,"I　honored　the　ad　to　protect","my　shops　reputation，","but　now　I'm　almost　bankrupt.","");
+				Message(5,"I　honored　the　ad　to　protect","my　shop's　reputation，","but　now　I'm　almost　bankrupt.","");
 
 				//Parin
 				Message(0,"Oh...","","","");
@@ -29242,7 +29242,7 @@ int main()
 	{
 		// ソンブレロ持ってる
 		//Pierre
-		Message(6,"Bonjour, my pretty","Mademoiselle!","","");
+		Message(6,"Bonjour，　my pretty","Mademoiselle!","","");
 
 		//Parin
 		Message(0,"Still　in　love　with　France，　I　see.","","","");
@@ -29314,12 +29314,12 @@ int main()
 
 		//Parin
 		Message(0,"Francois?","Oh，　the　dove　that","lives　in　your　hat?","");
-		Message(0,"Could　he　have　flew　away","when　you　changed　hats?","","");
+		Message(0,"Could　he　have　flown　away","when　you　changed　hats?","","");
 		Message(0,"Maybe　your　new","one　is　uncomfortable?","","");
 
 		//Pierre
 		Message(6,"What　could　have　happened...?","Where　could　he　have　gone?","","");
-		Message(6,"Senorita...if you see","Francois，bring him","back, por favor.","");
+		Message(6,"Senorita...if you see","Francois，　bring him","back，　por favor.","");
 		Message(6,"He　couldn't　have　gotten","very　far...right?","","");
 
 		ch[400] = -1;
@@ -29809,7 +29809,7 @@ int main()
 		}
 		else
 		{
-			Message(6,"If you find anything I could","sit down on, please tell me.","","");
+			Message(6,"If you find anything I could","sit down on，　please tell me.","","");
 			ch[400] = -1;
 			return 0;
 		}
@@ -30153,7 +30153,7 @@ int main()
 			{
 				// 鉢植えなし
 				Message(6,"Speaking　of　which，　I　wonder","where　my　beloved　Potted　Plant","could　have　gotten　to...","");
-				Message(6,"Puku　said　he　may　have","saw　it　in　the　ruins","where　he　was　held　prisoner.","");
+				Message(6,"Puku　said　he　may　have","seen　it　in　the　ruins","where　he　was　held　prisoner.","");
 			}
 		}
 	}
@@ -30170,7 +30170,8 @@ int main()
 		else
 		{
 			//Pierre
-			Message(6,"That　was　the　largest","You're　not　hurt，　are　you，　Mademoiselle?","","");
+			Message(6,"That　was　the　largest","earthquake　I've　ever　felt.","","");
+			Message(6,"You're　not　hurt，　are　you，　Mademoiselle?","","","");
 		}
 	}
 	if (ch[1513] && !ch[1571])
@@ -31462,7 +31463,7 @@ int main()
 
 		//Chucky
 		Message(11,"I'm　so　much　older　than　you　now!","You're　still　a　kid!","","");
-		Message(11,"An immature kid who can't","even dress cool, huh?","","");
+		Message(11,"An immature kid who can't","even dress cool，　huh?","","");
 		
 		Fill(2,0.8);
 		ch[420] = -10000;
@@ -32969,7 +32970,7 @@ int main()
 			Message(13,"I　bet　you're　thinking　that","not　many　people　live　here.","","");
 			Message(0,"Yeah，　where　is　everybody?","","","");
 			Message(13,"The　men　all　work　at　the　mines","during　the　day.","","");
-			Message(13,"Our guard dog，Puchi，certainly has","been barking up a storm today.","","");
+			Message(13,"Our guard dog，　Puchi，　certainly has","been barking up a storm today.","","");
 			Message(13,"I wonder what's the matter?","","","");
 		}
 		else
@@ -33046,7 +33047,7 @@ int main()
 			//Cylinder
             // In JP, he calls it an occult-themed book, not a difficult book, so I went with both
             // おや、パリンちゃん、ずいぶんオカルトチックな本を持っているね
-			Message(15,"Quite a difficult","occult-looking book you've","got there, Parin.","");
+			Message(15,"Quite a difficult","occult-looking book you've","got there，　Parin.","");
 
 			//Parin
 			Message(0,"This　Alchemy　Book?","","","");
@@ -33166,7 +33167,7 @@ int main()
 		else
 		{
 			//Cylinder
-			Message(15,"Oh ho, it's Parin.","Want to see some drill parts?","","");
+			Message(15,"Oh ho，　it's Parin.","Want to see some drill parts?","","");
 		}
 	}
 	if (ch[1513] && !ch[1571])
@@ -34042,7 +34043,7 @@ int main()
 				Message(20,"Well　now，　have　you　found","any　rare　medals　for　me?","","");
 				Message(0,"Grandpa，　come　on!","Tell　me　where　they're　hidden!","","");
 				Message(20,"Ho　ho，　Parin.　Telling","you　wouldn't　be　any　fun!","","");
-				Message(20,"You're　not　giving　up，　are　you　?","","","");
+				Message(20,"You're　not　giving　up，　are　you?","","","");
 				
 				SelStart(50);
 				SelText("Give　up",1);
@@ -34263,7 +34264,7 @@ int main()
 				if (ch[220] < 2)
 				{
 					//Hyperbolic
-					Message(20,"Word　in　town　is　that","you've　been　quite　the","mischievious　one　lately.","");
+					Message(20,"Word　in　town　is　that","you've　been　quite　the","mischievous　one　lately.","");
 					//Parin
 					Message(0,"I　didn't　do　it!　Honest!","","","");
 					//Hyperbolic
@@ -34285,7 +34286,7 @@ int main()
 					else
 					{
 						//Hyperbolic
-						Message(20,"Word　in　town　is　that","you've　been　quite　the","mischievious　one　lately.","");
+						Message(20,"Word　in　town　is　that","you've　been　quite　the","mischievous　one　lately.","");
 						//Parin
 						Message(0,"It　wasn't　me!","","","");
 					}
@@ -34360,7 +34361,7 @@ int main()
 				else
 				{
 					//Hyperbolic
-					Message(20,"Ho　ho!　I've　forgotton　all","about　life　in　the　past...","","");
+					Message(20,"Ho　ho!　I've　forgotten　all","about　life　in　the　past...","","");
 				}
 			}
 		}
@@ -39196,7 +39197,7 @@ int main()
 	//KaguTest(10011,10); // PSP LINE ADDED
 	//Wait(10); // PSP LINE ADDED
 
-	SelStart(50)
+	SelStart(50);
 	if (suku)
 	{
 		if (ch[2501]==12)
@@ -57025,7 +57026,7 @@ int main()
 		{
 			// Popon中
 			//Doc
-			Message(14,"A　human?　Another　","dimensional　hole　must　","opened　somewhere.","");
+			Message(14,"A　human?　Another　","dimensional　hole　must　have","opened　somewhere.","");
 			//Popon
 			Message(0,"Dimensional...　hole?","","","");
 			//Doc
@@ -57120,7 +57121,7 @@ int main()
 		{
 			// Docイベント１：パーツが足りない
 			//Doc
-			Message(14,"A　human?　Another　","dimensional　hole　must　","opened　somewhere.","");
+			Message(14,"A　human?　Another　","dimensional　hole　must　have","opened　somewhere.","");
 
 			//Parin
 			Message(0,"Dimensional...　hole?","","","");
@@ -57970,7 +57971,7 @@ int main()
 		else
 		{
 			Message(14,"You're the only one able","to avoid this many lasers.","","");
-			Message(0,"Your past record is","better， however. You should work harder next time.","","");
+			Message(0,"Your past record is better，","however. You should work","harder next time.","");
 			Message(14,"Take this Bronze Medal.","","","");
 			KaguTest(20022,77);
 			GetItem(77);
@@ -59193,7 +59194,7 @@ int main()
 			//str = "" + ch[2145] + "：" + ch[2325] + "で圧勝するとは……";
 			str = "The score was " + ch[2145] + " to " + ch[2325] + ",you crushed us...";
             // JP line is 凄いな。世界を目指すモトロ・アストラルズに
-            Message(19,"Quite impressive.","The Motoro Astrals are aiming to be the world champions.",str,"");
+            Message(19,"Quite impressive.","The Motoro Astrals are aiming","to be the world champions.",str);
             //JP line is 世界を目指しているわりに弱すぎるんじゃない？
 			Message(0,"Aren't you guys a bit weak","to be aiming that high?","","");
 			Message(19,"Ugh...","Y-you　are　incredibly　skilled.","","");
@@ -59253,7 +59254,7 @@ int main()
 		//str = "" + ch[2145] + "：" + ch[2325] + "で圧勝するとは……";
 		str = "The score was " + ch[2145] + " to " + ch[2325] + ",you crushed us...";
         // JP line is 凄いな。世界を目指すモトロ・アストラルズに
-        Message(19,"Quite impressive.","The Motoro Astrals are aiming to be the world champions.",str,"");
+        Message(19,"Quite impressive.","The Motoro Astrals are aiming","to be the world champions.",str);
         //JP line is 世界を目指しているわりに弱すぎるんじゃない？
 		Message(0,"Aren't you guys a bit weak","to be aiming that high?","","");
 		Message(19,"Ugh...","Y-you　are　incredibly　skilled.","","");
@@ -59368,7 +59369,7 @@ int main()
 		KaguTest(10006,1);
 		KaguTest(10007,0);
 		KaguTest2(10008,0,"Use　the　cursor　along　with　C　for　Guard　Dash.");
-		KaguTest2(10008,1,"For　the　mouse，double　click　the　left　button　to　execute!!");
+		KaguTest2(10008,1,"For　the　mouse，　double　click　the　left　button　to　execute!!");
 		KaguTest(10010,10);
 		Message(0,"","","","");
 		KaguTest(10011,10);
@@ -63755,7 +63756,7 @@ int main()
 	KaguTest(10006,1);
 	KaguTest(10007,0);
 	KaguTest2(10008,0,"Future　site　of　my　vacation　mansion.");
-	KaguTest2(10008,1,"Hey　Kid.　No　Tresspassing.");
+	KaguTest2(10008,1,"Hey　Kid.　No　Trespassing.");
 	KaguTest2(10008,3,"s200Signed，　Pecky.");
 	KaguTest(10010,10);
 	
@@ -65153,7 +65154,7 @@ int main()
 	if (!ch[1505])
 	{
 		//Mosby
-		Message(59,"Ejst　str　upi　jrtr　gpt?","Esdyomh　yo，r?","","");
+		Message(59,"Ejst　str　upi　jrtr　gpt?","Esdyomh　yo，　r?","","");
 		Message(59,":ogr.　Divj　Mpmdrmdr.","","","");
 	}
 	ch[400] = -1;
@@ -65956,7 +65957,7 @@ int main()
 			ch[429] = 1;
 			KaguTest(30036,16);
 			Wait(30);
-			Message(16,"Hold　it!","I　orderd "+order+"!!","","");
+			Message(16,"Hold　it!","I　ordered "+order+"!!","","");
 		}
 		Message(16,"Forget　it.","Don't　you　train　your　staff?","","");
 		ch[420] = 9;
@@ -66051,7 +66052,7 @@ int main()
 			ch[429] = 1;
 			KaguTest(30036,20);
 			Wait(30);
-			Message(20,"Hold　it　hold　it!","I　orderd　"+order+"!!","","");
+			Message(20,"Hold　it　hold　it!","I　ordered　"+order+"!!","","");
 		}
 		Message(20,"My　own　granddaughter...","such　a　shame...","","");
 		ch[420] = 9;
@@ -66113,7 +66114,7 @@ int main()
 		SE(853);
 		KaguTest(10006,0);
 		KaguTest(10007,1);
-		KaguTest2(10008,0,"Got　Wallpaper　#5:　|Really Boring Class|");
+		KaguTest2(10008,0,"Got　Wallpaper　#8:　|Really　Boring　Class.|");
 		KaguTest2(10008,2,"You can use the desk in Parin's house");
 		KaguTest2(10008,3,"to change a desktop wallpaper.");
 		KaguTest2(10009,0,"kb008s.bmp");
@@ -66204,7 +66205,8 @@ int main()
 //	KaguTest(10012,0);
 
     // We use the trading quest flag for when you give the cake to Grandpa to lock this out so you don't accidentally eat it.
-    if (ch[400] != -1)
+    // ch[400] is the character Parin is talking to (reset to -1 after every talk), not a quest flag,
+    // so the cake is always given back. There is only one Choco Cake, and it is gone after Grandpa's trade.
     {
         GetItem(30);   // Return Choco Cake
         // Make it obvious that Parin doesn't want any more (despite her eating animation), and that maybe she should find someone to share it with
@@ -67038,7 +67040,7 @@ int main()
 		{
 			//▼王子と四天王登場後 !ch[2330]
 			//Popon
-			Message(56,"That　legendary　drill　looks","fearsomly　powerful.","","");
+			Message(56,"That　legendary　drill　looks","fearsomely　powerful.","","");
 			Message(56,"Almost　as　powerful","as　my　own　weapon...","","");
 
 			//Parin
@@ -67094,7 +67096,7 @@ int main()
 		{
 			//▼王子戦終了後 !ch[1538]
 			//Popon
-			Message(56,"See　the　|real|　ending..","","","");
+			Message(56,"See　the　|real|　ending...","","","");
 			Message(56,"Only　then　can　we","play　together.","","");
 			Message(56,"I　shall　show　you","my　weapon，　as　promised.","","");
 		}
@@ -67695,7 +67697,7 @@ int main()
 				}
 				if (ch[258] < 2)
 				{
-					Message(58,"If　you　wish　to　pass，","someone　to　entertain　me.","","");
+					Message(58,"If　you　wish　to　pass，　bring","someone　to　entertain　me.","","");
 				}
 				else
 				{
@@ -67703,12 +67705,12 @@ int main()
 					{
 						//番人
 						Message(58,"Something　wrong?","Again...","","");
-						Message(58,"If　you　wish　to　pass，","someone　to　entertain　me.","","");
+						Message(58,"If　you　wish　to　pass，　bring","someone　to　entertain　me.","","");
 					}
 					else
 					{
 						//番人
-						Message(58,"If　you　wish　to　pass，","someone　to　entertain　me.","","");
+						Message(58,"If　you　wish　to　pass，　bring","someone　to　entertain　me.","","");
 						Message(58,"...You　do　not　understand?","","","");
 						Message(58,"All　right　then.","You　may　buy　a　hint　for　￥1，000.","","");
 
@@ -67737,7 +67739,7 @@ int main()
 						else
 						{
 							//番人
-							Message(58,"If　you　wish　to　pass，","someone　to　entertain　me.","","");
+							Message(58,"If　you　wish　to　pass，　bring","someone　to　entertain　me.","","");
 						}
 					}
 				}
@@ -67810,7 +67812,7 @@ int main()
 						Message(58,"No　no.　That's　squaresville，　baby!","","","");
 						Message(58,"If　you　wish　to　pass，","show　us　some　fashion　sense!","","");
 						Message(58,"...You　do　not　understand?","","","");
-						Message(58,"All　right　babe，　but　only　for　you.","Slip　me　￥1000　and　you　get　a　hint.","","");
+						Message(58,"All　right　babe，　but　only　for　you.","Slip　me　￥1，000　and　you　get　a　hint.","","");
 
 						SelStart(50);
 						SelText("Pay　￥1，000",1);
@@ -68675,7 +68677,7 @@ int main()
 			Message(7,"Little　bits　of　me","wash　away　with　the　rain","and　wind，　and　I　w-weather　away...","");
 
 			//番人
-			Message(58,"Excuse　me.","Could　you　please　stop?","it　will　take　forever　to　tell.","");
+			Message(58,"Excuse　me.","Could　you　please　stop?","It　will　take　forever　to　tell.","");
 
 			//Parin
 			Message(0,"Yeah，　he's　really","a　downer　today.","","");
@@ -70346,7 +70348,7 @@ int main()
 	KaguTest(10006,0);//発言初期化
 	
 	KaguTest2(10008,0,"Just　holding　this");
-	KaguTest2(10008,1,"makes　me　feel...　priviliged.");
+	KaguTest2(10008,1,"makes　me　feel...　privileged.");
 	
 	KaguTest(10012,0);
 }
@@ -70666,12 +70668,12 @@ int main()
 //	Message(0,"Really?","","","");
 //	Message(58,"Hahahaha!","","","");
 	Message(58,"Hey! You're great!","","","");
-	Message(58,"Oh，and have you heard?","","","");
+	Message(58,"Oh，　and have you heard?","","","");
 	Message(0,"Heard what?","","","");
-	Message(58,"While you're charging up your drill，","you can't fall，even if the ground shakes!","","");
+	Message(58,"While you're charging up your drill，","you can't fall，　even if the ground shakes!","","");
 	Message(0,"Really?","","","");
-	Message(58,"Hey，that means that you won't be","affected by the rocks that I drop!","","");
-	Message(0,"Probably shouldn't have told me then，huh?","","","");
+	Message(58,"Hey，　that means that you won't be","affected by the rocks that I drop!","","");
+	Message(0,"Probably shouldn't have told me then，　huh?","","","");
 	Message(58,"Hahahaha!","","","");
 	Look(58,18);
 }
@@ -70748,9 +70750,9 @@ int main()
 	Message(62,"Giiiiigaaaa.","","","");
 	Message(0,"That's strange...","You couldn't talk in the original PC version.","Maybe the collision detection is different...","");
 	Message(62,"Giga giga...","","","");
-	Message(0,"Poor thing.","You can only talk in one place,","and that's all you get to say...","");
-	Message(62,"You called，master?","","","");
-	Message(0,"That was your line，right?","","","");
+	Message(0,"Poor thing.","You can only talk in one place，","and that's all you get to say...","");
+	Message(62,"You called，　master?","","","");
+	Message(0,"That was your line，　right?","","","");
 	Message(62,"Giga giga...","","","");
 	Look(62,18);
 }
@@ -70828,9 +70830,9 @@ int main()
 		while (1) // loop for interview screen
 		{
 			ch[50] = -1;
-			SelStart(50)
+			SelStart(50);
 			SelText("Interview with Masako Okochi (Parin)", 1);
-			SelText("Interview with Moyu Arishima (Pino)，　Chie Satou (Poco)", 2);
+			SelText("Interview with Arishima (Pino) and Satou (Poco)", 2);
 			SelText("Interview with Hisayoshi Suganuma (Puku)", 3);
 			SelText("Back", 0);
 			SelEnd();
@@ -70848,11 +70850,11 @@ int main()
 
 					SelStart(50);
 					SelText("What kind of girl is Parin-chan?", 1);
-					SelText("Are there any parts of her that resemble you，　Okochi-san?", 2);
-					SelText("Were there any difficulties you encountered while acting in this role?", 3);
-					SelText("What do you think about all the surrounding characters being ghosts?", 4);
-					SelText("There are some pretty intense battles with the drill，　aren't there?", 5);
-					SelText("Are there any parts of Gurumin that you'd like people to pay attention to?", 6);
+					SelText("Is she anything like you?", 2);
+					SelText("Any difficulties in the role?", 3);
+					SelText("Everyone around her is a ghost?", 4);
+					SelText("Those intense drill battles?", 5);
+					SelText("Anything players should look for?", 6);
 					SelText("Back", 0);
 					SelEnd();
 
@@ -71152,9 +71154,9 @@ int main()
 						);
 
 						Message(65,
-							"Satou: Puku was kidnapped，　so I haven't met him yet.",
-							"Parin keeps making calm，　deadpan remarks to me.",
-							"",
+							"Satou: Puku was kidnapped，　so I haven't",
+							"met him yet. Parin keeps making calm，",
+							"deadpan remarks to me.",
 							""
 						);
 
@@ -71231,7 +71233,7 @@ int main()
 						);
 
 						Message(65,
-							"Sato: He's a very laid-back character.",
+							"Satou: He's a very laid-back character.",
 							"When he's curious or happy，　I add expressions.",
 							"Even though he uses the same Po sound",
 							"at the end of his sentences"
@@ -71248,9 +71250,9 @@ int main()
 					SelStart(50);
 					SelText("What kind of character is Puku?", 1);
 					SelText("Arishima-san's reaction to your casting?", 2);
-					SelText("Are there any things you're careful about when playing Puku?", 3);
+					SelText("What do you focus on as Puku?", 3);
 					SelText("What's it like recording together in the studio?", 4);
-					SelText("It sounds like you have a lot of lines，　so it must be tough.", 5);
+					SelText("You have a lot of lines，　right?", 5);
 					SelText("Back", 0);
 					SelEnd();
 
@@ -71277,7 +71279,7 @@ int main()
 
 						Message(65,
 							"He's a very anxious character in every way.",
-							"He doesn't show much emotion at first,",
+							"He doesn't show much emotion at first，",
 							"but he gradually changes.",
 							""
 						);
@@ -71293,10 +71295,10 @@ int main()
 					if (ch[50] == 2)
 					{
 						Message(0,
-							"Arishima-san，　who plays Pino，　reacted with",
-							"'Oh，　really?' when she heard that Suganuma-san",
-							"was playing the older brother role.",
-							""
+							"Arishima-san，　who plays Pino，",
+							"reacted with 'Oh，　really?' when she heard",
+							"that Suganuma-san was playing",
+							"the older brother role."
 						);
 
 						Message(65,
@@ -71367,15 +71369,15 @@ int main()
 						);
 
 						Message(65,
-							"Parin has the most appearances，　since she's the protagonist.",
-							"But Puku acts as the narrator，　so he has the most lines.",
-							"So it's quite challenging.",
-							""
+							"Parin has the most appearances，　since she's",
+							"the protagonist. But Puku acts as the narrator，",
+							"so he has the most lines.",
+							"So it's quite challenging."
 						);
 
 						Message(65,
 							"Everyone's working really hard，　",
-							"so I hope your enjoy our performances.",
+							"so I hope you enjoy our performances.",
 							"",
 							""
 						);
