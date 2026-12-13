@@ -4545,6 +4545,8 @@
 0006 00 30 00 24 ---- ---- ---- ---- ----- FLAG     00003952 00000001 00000000 00000000 00000000 00000000 00000000 00000000
 0006 00 30 00 24 ---- ---- ---- ---- ----- EVENT    00000300 00000000 00000000 00000000 00000000 00000000 00000000 00000000
 0006 00 30 00 24 ---- ---- ---- ---- ----- FLAG     00002497 00000000 00000000 00000000 00000000 00000000 00000000 00000000
+// Giga talk point (developer room)
+0006 00 30 00 24 2098 ---- ---- ---- ----- DAO      -0000250 -0000700 00000000 00000300 しらべる 00020062 00000000 00000000
 
 // 大家の部屋
 0003 00 30 00 24 ---- ---- ---- ---- ----- OBJ      00000485 -0000275 00000025 00000227 00000000 00000000 00000000 00000000
@@ -22547,7 +22549,7 @@ int main()
 				Message(19,"Me?","","","");
                 // JP line is 我輩はホッカーに燃えているメダルマニアの間では有名なネコおばけである
 				//Message(19,"I　am　a　cat　monster.　I　like","to　collect　rare　medals.","I　also　love　hoccer.","");
-                Message(19,"I am a well-known cat monster","amongst medal enthusiasts.","My collection is second to none.","I also love hoccer.");
+                Message(19,"I am a well-known cat monster amongst","medal enthusiasts. My collection is second to none.","I also love hoccer.","");
 
 				//Parin
 				Message(0,"Hoccer?","","","");
@@ -22586,7 +22588,7 @@ int main()
 				Message(19,"Me?","","","");
                 // JP line is 我輩はホッカーに燃えているメダルマニアの間では有名なネコおばけである
 				//Message(19,"I　am　a　cat　monster.　I　like","to　collect　rare　medals.","I　also　love　hoccer.","");
-                Message(19,"I am a well-known cat monster","amongst medal enthusiasts.","My collection is second to none.","I also love hoccer.");
+                Message(19,"I am a well-known cat monster amongst","medal enthusiasts. My collection is second to none.","I also love hoccer.","");
 
 				//Parin
 				Message(0,"Hoccer?","","","");
@@ -28461,7 +28463,7 @@ int main()
 				//Disk
 				Message(5,"Oh， hello Parin. Thanks for putting up","those ads for me.","","");
                 // Original JP is ありがとう、これはお礼だよ
-				Message(5,"This　is　for　you，　just　a　token","of　my　appreciation.","","");
+				Message(5,"This is for you，　just a token of my appreciation.","","","");
 
 				//システム
 				SE(853);
@@ -39936,7 +39938,7 @@ int main()
 		}
 		else
 		{
-            Message(0,"“You've got all the pictures，  eh?","Speak the password.”?","","");
+            Message(0,"“You've got all the pictures，　eh?","Speak the password.”?","","");
 		}
 		string txt;
 		txt = Type(600);
@@ -57971,7 +57973,7 @@ int main()
 		else
 		{
 			Message(14,"You're the only one able","to avoid this many lasers.","","");
-			Message(0,"Your past record is better，","however. You should work","harder next time.","");
+			Message(0,"Your past record is","better， however. You should work harder next time.","","");
 			Message(14,"Take this Bronze Medal.","","","");
 			KaguTest(20022,77);
 			GetItem(77);
@@ -59194,7 +59196,7 @@ int main()
 			//str = "" + ch[2145] + "：" + ch[2325] + "で圧勝するとは……";
 			str = "The score was " + ch[2145] + " to " + ch[2325] + ",you crushed us...";
             // JP line is 凄いな。世界を目指すモトロ・アストラルズに
-            Message(19,"Quite impressive.","The Motoro Astrals are aiming","to be the world champions.",str);
+            Message(19,"Quite impressive.","The Motoro Astrals are aiming to be the world champions.",str,"");
             //JP line is 世界を目指しているわりに弱すぎるんじゃない？
 			Message(0,"Aren't you guys a bit weak","to be aiming that high?","","");
 			Message(19,"Ugh...","Y-you　are　incredibly　skilled.","","");
@@ -59254,7 +59256,7 @@ int main()
 		//str = "" + ch[2145] + "：" + ch[2325] + "で圧勝するとは……";
 		str = "The score was " + ch[2145] + " to " + ch[2325] + ",you crushed us...";
         // JP line is 凄いな。世界を目指すモトロ・アストラルズに
-        Message(19,"Quite impressive.","The Motoro Astrals are aiming","to be the world champions.",str);
+        Message(19,"Quite impressive.","The Motoro Astrals are aiming to be the world champions.",str,"");
         //JP line is 世界を目指しているわりに弱すぎるんじゃない？
 		Message(0,"Aren't you guys a bit weak","to be aiming that high?","","");
 		Message(19,"Ugh...","Y-you　are　incredibly　skilled.","","");
@@ -70832,7 +70834,7 @@ int main()
 			ch[50] = -1;
 			SelStart(50);
 			SelText("Interview with Masako Okochi (Parin)", 1);
-			SelText("Interview with Arishima (Pino) and Satou (Poco)", 2);
+			SelText("Interview with Moyu Arishima (Pino)，　Chie Satou (Poco)", 2);
 			SelText("Interview with Hisayoshi Suganuma (Puku)", 3);
 			SelText("Back", 0);
 			SelEnd();
@@ -70850,11 +70852,11 @@ int main()
 
 					SelStart(50);
 					SelText("What kind of girl is Parin-chan?", 1);
-					SelText("Is she anything like you?", 2);
-					SelText("Any difficulties in the role?", 3);
-					SelText("Everyone around her is a ghost?", 4);
-					SelText("Those intense drill battles?", 5);
-					SelText("Anything players should look for?", 6);
+					SelText("Are there any parts of her that resemble you，　Okochi-san?", 2);
+					SelText("Were there any difficulties you encountered while acting in this role?", 3);
+					SelText("What do you think about all the surrounding characters being ghosts?", 4);
+					SelText("There are some pretty intense battles with the drill，　aren't there?", 5);
+					SelText("Are there any parts of Gurumin that you'd like people to pay attention to?", 6);
 					SelText("Back", 0);
 					SelEnd();
 
@@ -71154,9 +71156,9 @@ int main()
 						);
 
 						Message(65,
-							"Satou: Puku was kidnapped，　so I haven't",
-							"met him yet. Parin keeps making calm，",
-							"deadpan remarks to me.",
+							"Satou: Puku was kidnapped，　so I haven't met him yet.",
+							"Parin keeps making calm，　deadpan remarks to me.",
+							"",
 							""
 						);
 
@@ -71250,9 +71252,9 @@ int main()
 					SelStart(50);
 					SelText("What kind of character is Puku?", 1);
 					SelText("Arishima-san's reaction to your casting?", 2);
-					SelText("What do you focus on as Puku?", 3);
+					SelText("Are there any things you're careful about when playing Puku?", 3);
 					SelText("What's it like recording together in the studio?", 4);
-					SelText("You have a lot of lines，　right?", 5);
+					SelText("It sounds like you have a lot of lines，　so it must be tough.", 5);
 					SelText("Back", 0);
 					SelEnd();
 
@@ -71295,10 +71297,10 @@ int main()
 					if (ch[50] == 2)
 					{
 						Message(0,
-							"Arishima-san，　who plays Pino，",
-							"reacted with 'Oh，　really?' when she heard",
-							"that Suganuma-san was playing",
-							"the older brother role."
+							"Arishima-san，　who plays Pino，　reacted with",
+							"'Oh，　really?' when she heard that Suganuma-san",
+							"was playing the older brother role.",
+							""
 						);
 
 						Message(65,
@@ -71369,10 +71371,10 @@ int main()
 						);
 
 						Message(65,
-							"Parin has the most appearances，　since she's",
-							"the protagonist. But Puku acts as the narrator，",
-							"so he has the most lines.",
-							"So it's quite challenging."
+							"Parin has the most appearances，　since she's the protagonist.",
+							"But Puku acts as the narrator，　so he has the most lines.",
+							"So it's quite challenging.",
+							""
 						);
 
 						Message(65,
