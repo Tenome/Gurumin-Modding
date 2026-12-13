@@ -77,7 +77,7 @@ The English PC release contains 75 .itm files in *3dData* which encompass both t
 * Wallpaper: "Really Boring Class" is #8, not a second #5.
 * Restored cut-off lines: Pierre's "That was the largest earthquake I've ever felt.", "If you wish to pass, bring someone to entertain me.", "Another dimensional hole must have opened somewhere.", and Fan's "For once, he went off to work early".
 * Commas: a full-width comma is always followed by a space (it was drawn as "you,Parin"), and ASCII commas in dialogue are now full-width.
-* Giga in the developer room can be talked to: a talk point at his position starts his dialogue, since his body kept Parin out of talking range.
+* Giga in the developer room can be talked to: a talk point in front of him (labelled "Talk") starts his dialogue, since his body kept Parin out of talking range. The game always shows a "!" bubble for talk points; the Enhanced Rendering mod turns it into a normal "Talk" bubble.
 * The password hint "You've got all the pictures, eh?" no longer has a wide gap before "eh?".
 * Typos: Trespassing, mischievous, forgotten, ordered, monstrous, unconscious, Seize, privileged, fearsomely, it's been, its owner, Humans, shop's, have flown, have seen, Whoever, instincts get, a doubled "now", "ending...", "anything...", "are you?", "It will", ￥1，000, "you enjoy", "Satou".
 
