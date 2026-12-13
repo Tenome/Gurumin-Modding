@@ -72,7 +72,7 @@ The English PC release contains 75 .itm files in *3dData* which encompass both t
 ### 12.12.2026
 * The release zips now carry every fixed cutscene file (`3ddata`), not only `map.itm`. Before, the PSP Outfits zip had none of the 17 fixed cutscene files and the Mosby zip had 4.
 * Mosby: `isk_3_3.itm` was missing (its four translated lines never showed). "I guess not." (そうかもね) is now "Maybe so.", and "What are doing here?" is now "What are you doing here?".
-* Choco Cake: the cake is always given back. The old check used `ch[400]`, which is the character Parin is talking to and is reset to -1 after every talk, so the cake could still be eaten and lost.
+* Choco Cake: the cake is always given back. The old check used `ch[400]`, which is the character Parin is talking to and is reset to -1 after every talk, so the cake could still be eaten and lost. The first bite heals fully, like the original cake (once per save, flag `ch[2101]`); later bites don't.
 * Disk's "Just put all of them up for me" box had one argument too many, and the Boss Rush interview menu had a missing `;`.
 * Wallpaper: "Really Boring Class" is #8, not a second #5.
 * Restored cut-off lines: Pierre's "That was the largest earthquake I've ever felt.", "If you wish to pass, bring someone to entertain me.", "Another dimensional hole must have opened somewhere.", and Fan's "For once, he went off to work early".

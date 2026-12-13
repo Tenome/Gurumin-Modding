@@ -66224,6 +66224,12 @@ int main()
     // so the cake is always given back. There is only one Choco Cake, and it is gone after Grandpa's trade.
     {
         GetItem(30);   // Return Choco Cake
+        // The first bite heals fully, like the original cake (ch[2101] is otherwise unused); later bites don't.
+        if (ch[2101] == 0)
+        {
+            ch[2101] = 1;
+            Recover(0,100,1.0,0.0,10.0);
+        }
         // Make it obvious that Parin doesn't want any more (despite her eating animation), and that maybe she should find someone to share it with
         Message(0,"I have some leftover cake!","","","");
         return 0;
